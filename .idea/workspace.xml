@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="2b7edd9f-20cf-454a-9e0c-0685742dc7ef" name="Changes" comment="" />
+    <list default="true" id="2b7edd9f-20cf-454a-9e0c-0685742dc7ef" name="Changes" comment="Pushed main files">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,11 +16,85 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "emaraksdev"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/emaraksdev/DAW-Project.git",
+    "accountId": "d1c7afb1-2ea2-454f-9597-7ce00f0f63bf"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000253" />
+      <entry key="S2" value="1.0005459743361653" />
+      <entry key="S5" value="1.0898392285917922" />
+      <entry key="S10" value="1.5778687665281113" />
+      <entry key="S30" value="5.055859514725603" />
+      <entry key="S60" value="15.891723698380197" />
+      <entry key="M2" value="39.074951509748686" />
+      <entry key="M5" value="74.47949396707608" />
+      <entry key="M10" value="94.05589987524996" />
+      <entry key="M15" value="101.89095979435865" />
+      <entry key="M30" value="110.50817615449468" />
+      <entry key="H1" value="115.13849281590231" />
+      <entry key="H2" value="117.53951717141688" />
+      <entry key="H4" value="118.76221937659604" />
+      <entry key="D1" value="119.79264689528776" />
+      <entry key="W1" value="119.97035213722476" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.7022224378689985" />
+      <entry key="MS500" value="0.9317404293047968" />
+      <entry key="S2" value="0.9829949263736224" />
+      <entry key="S5" value="1.0793644423974669" />
+      <entry key="S10" value="1.560769964417633" />
+      <entry key="S30" value="5.02365471100127" />
+      <entry key="S60" value="15.845237316582512" />
+      <entry key="M2" value="39.02107464043165" />
+      <entry key="M5" value="74.43881665532017" />
+      <entry key="M10" value="94.03018365632884" />
+      <entry key="M15" value="101.87237427577342" />
+      <entry key="M30" value="110.49808946811478" />
+      <entry key="H1" value="115.13323598529007" />
+      <entry key="H2" value="117.536833388105" />
+      <entry key="H4" value="118.76086338547861" />
+      <entry key="D1" value="119.79241891627771" />
+      <entry key="W1" value="119.97031952000047" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 6,
   "fromUser": false
 }]]></component>
   <component name="ProjectId" id="3N6po6LuRoL4u5oY9k2dT5PsF4P" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -22,9 +102,16 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
@@ -42,11 +129,36 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796577542211</updated>
-      <workItem from="1796577543229" duration="1000" />
+      <workItem from="1796577543229" duration="651000" />
     </task>
+    <task id="LOCAL-00001" summary="main">
+      <option name="closed" value="true" />
+      <created>1796577574230</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796577574230</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Pushed main files">
+      <option name="closed" value="true" />
+      <created>1796577678250</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796577678250</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="main" />
+    <MESSAGE value="Pushed main files" />
+    <option name="LAST_COMMIT_MESSAGE" value="Pushed main files" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/DAW_Project$main.coverage" NAME="main Coverage Results" MODIFIED="1796578175959" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
